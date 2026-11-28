@@ -5,7 +5,7 @@
 
 | ID | Feature | Prio | Status | Dependencies | Spec-Pfad |
 |----|---------|------|--------|--------------|------|
-| PROJ-1 | Erstes Feature (Überschrift-Status, Klammerzusatz) | P0 | Deferred (PR #3) | — | features/PROJ-1-erstes-feature.md |
+| PROJ-1 | Erstes Feature (Überschrift-Status, Klammerzusatz) | P0 | Planned (PR #3) | — | features/PROJ-1-erstes-feature.md |
 | PROJ-2 | Zweites Feature (Listenpunkt-Status, ohne Last Updated) | P0 | In Progress | PROJ-1 | features/PROJ-2-zweites-feature.md |
 | PROJ-3 | Drittes Feature (unbekannter Zellinhalt) | P1 | Approved | PROJ-1 | features/PROJ-3-drittes-feature.md |
 | PROJ-4 | Viertes Feature (Verlaufsabschnitt vorhanden) | P1 | Done | — | features/PROJ-4-viertes-feature.md |

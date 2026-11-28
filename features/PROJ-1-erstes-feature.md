@@ -15,4 +15,5 @@ Testhafte Feature-Spec mit der Statusangabe als Überschrift.
 |---|---|---|---|---|
 | 2026-11-28 | Approved | Done | Statusprüfung abgeschlossen | Coding Tracker |
 | 2026-11-28 | Done | Deferred | Geschuetzter Branch | Coding Tracker |
+| 2026-11-28 | Deferred | Planned | Datenqualitaet fuer PROJ-1 | Coding Tracker |
 <!-- coding-tracker:end -->
