@@ -13,4 +13,6 @@
 | PROJ-6 | Sechstes Feature (doppelte ID) | P1 | Approved | — | features/PROJ-6-sechstes-feature.md |
 | PROJ-6 | Sechstes Feature (zweite Fundstelle) | P1 | Approved | — | features/PROJ-6-sechstes-feature.md |
 | PROJ-7 | Siebtes Feature (zu kurze Zeile) | P1 | |
+| PROJ-8 | Achtes Feature (Zeile ohne Statusspalte) | P1
+| PROJ-9 | Neuntes Feature (sehr grosse Spec) | P1 | Planned | — | features/PROJ-9-grosse-spec.md |
 
