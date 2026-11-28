@@ -14,4 +14,3 @@
 | PROJ-6 | Sechstes Feature (zweite Fundstelle) | P1 | Approved | — | features/PROJ-6-sechstes-feature.md |
 | PROJ-7 | Siebtes Feature (zu kurze Zeile) | P1 | |
 
-Fremde Aenderung zwischen Vorschau und Schreiben.
