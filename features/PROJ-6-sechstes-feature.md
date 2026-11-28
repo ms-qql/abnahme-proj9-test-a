@@ -1,6 +1,6 @@
 # PROJ-6: Sechstes Feature
 
-## Status: Approved
+## Status: Planned
 **Created:** 2026-11-06
 **Last Updated:** 2026-11-28
 
