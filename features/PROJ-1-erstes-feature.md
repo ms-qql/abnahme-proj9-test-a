@@ -1,6 +1,6 @@
 # PROJ-1: Erstes Feature
 
-## Status: Deferred
+## Status: Planned
 **Created:** 2026-11-01
 **Last Updated:** 2026-11-28
 
